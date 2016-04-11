@@ -6,7 +6,7 @@ Initial list of meters [work in progress]:
 * Abbott FreeStyle InsuLinx
 * Abbott FreeStyle Lite
 * Abbott FreeStyle Precision Neo
-* Bayer Contour (Contour)
+* Bayer Contour
 * Bayer Contour Next
 * Bayer Contour Next EZ
 * Bayer Contour Next Link
