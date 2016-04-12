@@ -13,3 +13,7 @@ Can't someone ruin the database by entering fake data?
 Should I only report tests where the meters are way off?
 
 How do glucose meters work?
+
+Can I use two different drops of blood instead?
+
+What is the point of all this?
